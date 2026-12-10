@@ -1,0 +1,243 @@
+{
+  "repository": "FrancisRVillatoro/hepatic-polyamine-skm-reproducibility",
+  "release": "v1.0.1",
+  "commit": "c0520d8b5e5542f4477c59f213d8b1accd2a9d9d",
+  "version_doi": "10.5281/zenodo.22274449",
+  "baseline_manifest_git_blob_sha1": "7a7c51a8edec342c099b8d1c9c8b3ac374e0f2ea",
+  "files": {
+    "data/skm_robustness.csv": {
+      "sha256": "67b67f063b902fb9da319a97b40c167186736d48c29b1de06b87a0b7e7e7b024",
+      "git_blob_sha1": "368df234d304a4060beb3fda63537d9ca705c2ed",
+      "canonical_path": "data/skm_robustness.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/rho_branch.csv": {
+      "sha256": "48f21b565fa2398fe4e5ef2e332b5a2360a585accd68437611b83025d2f5ddeb",
+      "git_blob_sha1": "f88585ebd74700104652f44c66e04f8386a7a1b2",
+      "canonical_path": "data/rho_branch.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/mat_control_gains_published.csv": {
+      "sha256": "6b61b1e6a8fd9433cd01edad2fab71423191d49b5beceadb7a6cb6873d271835",
+      "git_blob_sha1": "aa65278d1d8dae9392df13f457d99837161fca6c",
+      "canonical_path": "data/mat_control_gains_published.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/mat_control_gains_constant-total.csv": {
+      "sha256": "f375220e1735625f6860437b54914dfb052c77b2baaf34f7b4d546a15ac583f9",
+      "git_blob_sha1": "07e9f15773abc8807faa229a3cc3bbb87e6ba7de",
+      "canonical_path": "data/mat_control_gains_constant-total.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/mat_control_gains_flux-matched.csv": {
+      "sha256": "44036df554995745314ee6c00b0d13dbe82dd547eae5ff479afd12cbf3abc542",
+      "git_blob_sha1": "4a2adc940bff78307654129fc70824e501448c21",
+      "canonical_path": "data/mat_control_gains_flux-matched.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/mat_control_methionine_palc_published.csv": {
+      "sha256": "0b72022dbbf82de373418e18f8e82b4fae79167ba87193f233b71a53994b00e2",
+      "git_blob_sha1": "f85ee42fb03954eaef203e5d591a285155bea95a",
+      "canonical_path": "data/mat_control_methionine_palc_published.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/mat_control_methionine_palc_constant-total.csv": {
+      "sha256": "b04cb0670914cc267e7093d5eb04bbc2b88867e72a956e60f90ae05f08756b90",
+      "git_blob_sha1": "1be3cf2b7fff12ce74d517e6898446461e12e262",
+      "canonical_path": "data/mat_control_methionine_palc_constant-total.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/mat_control_methionine_palc_flux-matched.csv": {
+      "sha256": "667ca78f0560c8715b63691a4b939aacd37b1a7ee3e49d47fcfa765024baf738",
+      "git_blob_sha1": "f520fd569a97d453e4a421a19935ac87abc47207",
+      "canonical_path": "data/mat_control_methionine_palc_flux-matched.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/sam_asymptotic_conditional_branch.csv": {
+      "sha256": "12e3670bccdcdbc31af985ddd207edf92e5fbfc2098209cc8a37a5faa7c3d346",
+      "git_blob_sha1": "825a08996eb7d8b43b21e9d9e8bdb77aabbfba14",
+      "canonical_path": "data/sam_asymptotic_conditional_branch.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/sam_asymptotic_summary.csv": {
+      "sha256": "ad615734d781bbb52f030c59aa77abc72b122aeebb7ac9df24bcd5ef0e93e0e8",
+      "git_blob_sha1": "56669b9496c4b5aa8324b54ed2e909b048aca629",
+      "canonical_path": "data/sam_asymptotic_summary.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/factorial_effects_metabolites.csv": {
+      "sha256": "dcc4ed4ac401887366a8dd12ccf491b4692afaee05b4cd4903c9edcc62964184",
+      "git_blob_sha1": "2994d958a7b96fa4cd2404ea68740c248a7620d1",
+      "canonical_path": "data/factorial_effects_metabolites.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/factorial_effects_stability.csv": {
+      "sha256": "05a719592a47aab84ca2d377a3c846568a5d4571cf1a4147693ac16fbec0614d",
+      "git_blob_sha1": "f5ad9108d2ff0a50e0cd461826c105e7735a97e8",
+      "canonical_path": "data/factorial_effects_stability.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/audit_control_sweeps.csv": {
+      "sha256": "478efdc1bb5b5bf708b61a8f1262fa1f305d72f75fdb9b3f32ea515d09a738c1",
+      "git_blob_sha1": "d4f79421a74b82f687da8ccad1268cdc2b9b5701",
+      "canonical_path": "data/audit_control_sweeps.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/q3n3_empirical_bifurcation_branch.csv": {
+      "sha256": "4a6d2ee1938a1471ea4f8ce9c25cf2de92e77dd166264558a298a997529d103e",
+      "git_blob_sha1": "911def996bfb48af980a403bcc87ab43ff945d3d",
+      "canonical_path": "data/q3n3_empirical_bifurcation_branch.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/q3n3_a2p9_full47D.csv": {
+      "sha256": "09c3868b519208dafe4dfd74a9f93016c44a617b041a951ce8f756f6f243c86f",
+      "git_blob_sha1": "3a28db6a9fe293c34463dea4da52991884023681",
+      "canonical_path": "data/q3n3_a2p9_full47D.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/q3n3_exact_branch_thresholds.csv": {
+      "sha256": "461b32dd607c3c6619529dbd24c970741772d40941981703757c734f8dca8026",
+      "git_blob_sha1": "efb3f1ed005388cb8a31e639c5cef05fca8e84c4",
+      "canonical_path": "data/q3n3_exact_branch_thresholds.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/qn_complete_grid.csv": {
+      "sha256": "c85bf518784537f37ed6884e462f2c60da6754610ade8df8776d93d16593a18b",
+      "git_blob_sha1": "d027ed68d80658edfebd29ceb7c04c67668dbd97",
+      "canonical_path": "data/qn_complete_grid.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/empirical_cooperativity_grid.csv": {
+      "sha256": "9b6a5a7639cfe7499ec3bbab4a0b1dbe74337e9ba8b4c1c464c9e98ebe52a39f",
+      "git_blob_sha1": "f23c0e9833b05de78a269629d0ad6e49cbb9ceab",
+      "canonical_path": "data/empirical_cooperativity_grid.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/palc47_branch.csv": {
+      "sha256": "aeb73de12124d0f05486b3f738799ab21f59a0c396793896f475bc0f7f5f2034",
+      "git_blob_sha1": "610aa78bcb6387a5e981d02ebc8e27f1355a8748",
+      "canonical_path": "data/palc47_branch.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/palc47_folds.csv": {
+      "sha256": "2bae642803f0fa7c12a04a5596027ecbede737b5d146e2485bad966d60883721",
+      "git_blob_sha1": "698ff108e2d885ccce9d45c8303bb5628f83554b",
+      "canonical_path": "data/palc47_folds.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/m_sensitivity_q3n3.csv": {
+      "sha256": "3d31db3089467c46131554d5ecf71ba746628e6fc332bc0c1746eb5eadd73532",
+      "git_blob_sha1": "d8b1a0d9b7bb02c1e9fb8abea52660ddf8ee2982",
+      "canonical_path": "data/m_sensitivity_q3n3.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/m_sensitivity_selected.csv": {
+      "sha256": "641a8601ef067618c48844485ae4af4b0d7960580f6b6d7d52bf10917c98a74d",
+      "git_blob_sha1": "81e997c0a7a5f5a3a9312cb7ca851e0c905d7e4d",
+      "canonical_path": "data/m_sensitivity_selected.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/rho0_sensitivity_q3n3.csv": {
+      "sha256": "9190bbabaf6c8255aa4ccfe0f691e8c66052b7678c0f53dc86be7fd1088d1567",
+      "git_blob_sha1": "d43ee77de5293a7c40135caba9f754cb6a18edbb",
+      "canonical_path": "data/rho0_sensitivity_q3n3.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/rho0_cusp_q3n3.csv": {
+      "sha256": "aff0b367a412c1d89e7a6563348c7d66be743eb1dabac44c935c6093822c8823",
+      "git_blob_sha1": "90e5284d9ead49780be40431ad9fd7ed31953bf7",
+      "canonical_path": "data/rho0_cusp_q3n3.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/tauY_branch_summary.csv": {
+      "sha256": "0f91e37e2afe781f9e35f57ee87f2c833cc021b43e6548b73be9ff6b7a0d1348",
+      "git_blob_sha1": "9c0b406e9d072ea9bf73b95724f8af9a14745786",
+      "canonical_path": "data/tauY_branch_summary.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/homotopy_9paths.csv": {
+      "sha256": "bcdc2a80033dbbd0a6afc7b45f6e9aa691ed540084259c56dc4602cc537a97dd",
+      "git_blob_sha1": "03b595527f8f92dacc88e4c9e6a02fac8957f9ab",
+      "canonical_path": "data/homotopy_9paths.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/control_cube_5x5x5.csv": {
+      "sha256": "3e74e0f3aeb0517fcb64b8d631813862b269e0ca324962d66f7ffe5909c53cfb",
+      "git_blob_sha1": "cfcffc786cb0d0d747313cb9750df3e3924ad7d3",
+      "canonical_path": "data/control_cube_5x5x5.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/directional_skm_branch.csv": {
+      "sha256": "6b33143919088c0f25a305e194d4f3b4c8f97e6dba71895b8d53d87abf4f5eb9",
+      "git_blob_sha1": "67e2c69b8c6bf6cb74bfb51c777f318e069c9cdd",
+      "canonical_path": "data/directional_skm_branch.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/directional_pair_metrics_phys.csv": {
+      "sha256": "ae3f22e938873aad474530da289c55f1adf0449796a4474774ef0a679a8fc4c9",
+      "git_blob_sha1": "a9c4b720ac8a9184ea812414e3759ccf97d56c09",
+      "canonical_path": "data/directional_pair_metrics_phys.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/directional_pair_metrics_prol.csv": {
+      "sha256": "999807427239267caf119b8d76e3d1b968df06c293ae41e9cc23e3f2dba8236c",
+      "git_blob_sha1": "438aec62ff0ab9d74b6885590639607dbccab412",
+      "canonical_path": "data/directional_pair_metrics_prol.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/dynamic_hysteresis_up_T40000.csv": {
+      "sha256": "d58808c77e2c3d790ac23f28bcc048c6eccded6bb9c21bb3c821b833b78aa675",
+      "git_blob_sha1": "dbbb88026a888ac0a0c9ea3f4316391d2ac3585e",
+      "canonical_path": "data/dynamic_hysteresis_up_T40000.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/dynamic_hysteresis_down_T40000.csv": {
+      "sha256": "a4abe43eb6c4427d88a947b6c00d2e46905b5ccb99a69f7c550f2a9dec511e11",
+      "git_blob_sha1": "658b39bc12a4bd27b8b1e9c3bc639244620d2296",
+      "canonical_path": "data/dynamic_hysteresis_down_T40000.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/dynamic_switching_convergence.csv": {
+      "sha256": "08ba4d624a8d62466341aee9e4a7da4be8675984105c5743f9a91ad5e142fced",
+      "git_blob_sha1": "c6d435d0e083f3f71f67aaa394a4e9c66a2f92d4",
+      "canonical_path": "data/dynamic_switching_convergence.csv",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "source_code/audit_BIOMD0000000190.py": {
+      "sha256": "48475d08eabe0323f0fe474762363cde1017ad67e9325fc5e2b8ed3192ed7b15",
+      "git_blob_sha1": "ec6d0d774f3f2bd6826fc594152b555487ee4edc",
+      "canonical_path": "code/audit_BIOMD0000000190.py",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "source_code/BIOMD0000000190_url.xml": {
+      "sha256": "e0087d22a559278e556941d4b95014f7c9ef45d642f848c3d1fbf8785fd3b83d",
+      "git_blob_sha1": "3d7a7f3eafa82b56125bf7e96ee293bf45029779",
+      "canonical_path": "code/BIOMD0000000190_url.xml",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "source_code/slow_feedback_sensitivity.py": {
+      "sha256": "2c18d6c514229255ead7cede85d9922732297045cd2fa637de810f7d6c9b23b0",
+      "git_blob_sha1": "aa5ad2e7ca974ef50fd9044834c28e7a0b885b49",
+      "canonical_path": "code/slow_feedback_sensitivity.py",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "source_code/palc47_full.py": {
+      "sha256": "8414207c0f249e4251128602cdd16cba4d36b15905923cd1c31f2b16803fb796",
+      "git_blob_sha1": "52763174356c6c07401e93083c8fe11847cf2fe6",
+      "canonical_path": "code/palc47_full.py",
+      "verification": "byte-identical to checksum manifest retained in frozen v1.0.1"
+    },
+    "data/native_meal_cycle_day26_keypoints.csv": {
+      "sha256": "f6455094477802f1de8d69fa64bc75cc38cd512cffb6ea16651dc03497fd01b5",
+      "git_blob_sha1": "8fb8fa1984804280f879774d9a865039a755f753",
+      "canonical_path": "data/native_meal_cycle_day26_keypoints.csv",
+      "verification": "exact GitHub blob hash at frozen v1.0.1"
+    },
+    "data/native_meal_cycle_summary_v10_2.json": {
+      "sha256": "e9d66edc99775799c4476414dd7da2f078f2300a192eb4a638e13e05b65e210a",
+      "git_blob_sha1": "ee918f32774ffe6c40cf3fde26311938f32c86f9",
+      "canonical_path": "data/native_meal_cycle_summary_v10_2.json",
+      "verification": "exact GitHub blob hash at frozen v1.0.1"
+    }
+  }
+}

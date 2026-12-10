@@ -6,9 +6,10 @@ authors:
   - family-names: Villatoro
     given-names: Francisco R.
     affiliation: "Universidad de Málaga"
-version: 1.0.1
-date-released: 2026-09-03
-doi: 10.5281/zenodo.22274449
+    orcid: "https://orcid.org/0000-0003-4314-6213"
+version: 1.0.2
+date-released: 2026-12-10
+doi: 10.5281/zenodo.22162042
 url: "https://github.com/FrancisRVillatoro/hepatic-polyamine-skm-reproducibility"
 repository-code: "https://github.com/FrancisRVillatoro/hepatic-polyamine-skm-reproducibility"
 license: MIT
@@ -21,6 +22,9 @@ keywords:
 abstract: >-
   Python code, BioModels SBML inputs, and derived numerical data supporting a
   structural-kinetic, substrate-gain, continuation, regulatory-bistability,
-  compatibility-space spectral, and native meal-cycle analysis of hepatic
-  polyamine metabolism. The archive is a reproducibility object only and does
-  not contain the article manuscript or supplementary material.
+  compatibility-space spectral, fold-simplicity, cusp-robustness,
+  null-feedback, ensemble-specification, factorial-interaction, and
+  figure-provenance analysis of hepatic polyamine metabolism, together with the
+  script that draws the network schematic of the article. The archive is a
+  reproducibility object only and does not contain the article manuscript or
+  supplementary material.

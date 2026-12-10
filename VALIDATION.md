@@ -1,8 +1,9 @@
-# Validation record for v1.0.1
+# Validation record
 
 Release v1.0.1 preserves the v1.0.0 scientific core and adds the post-v1.0.0
-audits used through manuscript v10.2. No source BioModels kinetic equation is
-changed.
+audits used through manuscript v10.2. Release v1.0.2 preserves both and adds the
+final audits and the figure pipeline of the article; its results are summarized in
+the last sections. No source BioModels kinetic equation is changed.
 
 ## Frozen v1.0.0 closure workflow
 
@@ -107,11 +108,62 @@ and returns to `36.944782 uM` at midnight. Tightening BDF tolerances from
 This establishes that the sustained-input boundary is not a threshold that can
 be directly applied to the finite dinner pulse.
 
+## v1.0.2 final audits
+
+The values below are those of the archived outputs in `data/`.
+`code/run_v1_0_2_audits.py` reruns the programs from the repository files and
+compares their outputs with these.
+
+Fold simplicity (`fold_zero_simplicity_audit.json`). A local Schur-root
+refinement around the two archived PALC folds gives `a = 3.1086493312`
+(loss of the low state) and `a = 2.7236230090` (loss of the high state), with
+Schur residuals below `1e-14`, `h'(0) = 1.0035923` and `1.0028904`, and next
+constrained eigenvalue magnitudes `1.469e-2` and `1.312e-2 h^-1`. The zero
+eigenvalue is therefore algebraically simple at both folds.
+
+High-SAM tail sign (`tail_sign_audit_summary.json`). At
+`mu = 2.151802422190499`, the 80-digit re-equilibration has constrained residual
+`5.05e-71`. The rightmost physical eigenvalue is `-9.68e-15 h^-1`, with eigenpair
+residual `7.4e-78`, and the next eigenvalue modulus is `1.32e-2 h^-1`. The 48
+double-precision coordinate choices and the complex-step sweep all give negative
+values between `-1.75e-14` and `-2.5e-15 h^-1`. Their spread is comparable to the
+eigenvalue itself, so the sign rests on the multiprecision calculation. No uniform
+negative spectral gap at `mu_inf` is claimed.
+
+Cusp robustness (`cusp_robustness_summary.json`). With PCHIP applied to the
+computed SAM branch, the cusp lies at `rho0 = 0.0818025932`, `a = 2.0071101743`,
+`rho = 0.4063635467`, and `SAM = 55.94194879 uM`. The residuals are
+`|F| = 9.1e-82`, `|F_Y| = 6.9e-88`, and `|F_YY| = 1.4e-87`, with
+`F_YYY = -4.80373349` and unfolding determinant `-0.81207558`. Over four branch
+interpolants, `a_cusp` varies by `3.57e-6` and `rho0_cusp` by `1.89e-7`, `F_YYY`
+stays in `[-4.9458, -4.7820]`, and the determinant in `[-0.8120768, -0.8120754]`.
+Within the single PCHIP segment and steps from `1e-4` to `1e-3`, `F_YYY` stays in
+`[-4.803754, -4.803629]`.
+
+Null-feedback control (`m0_null_control_summary.json`). At `m = 0`, with
+`q = n = 3` and `rho0 = 0.05`, `A = Y0 = 0.3747561768` and the folds solve
+`Y^4 - 2Y + 3Y0 = 0`. They lie at `a = 3.3233658431` and `3.4089393370`, a
+bistable interval of width `0.0855734939`. The metabolic spectral abscissae at the
+two folds are `-1.3525e-2` and `-1.4478e-2 h^-1`, and `h'(0) = 1` exactly because
+the regulatory equation no longer depends on the metabolic state.
+
+Ensemble specification (`ensemble_sampling_specification.csv`). The 2006
+ensembles use seed `20260801` for the sign-only ensemble (200,000 draws) and seeds
+`20260811` to `20260815` for the anchored ensembles with envelope factors 1.5, 2, 3,
+5, and 10 (100,000 draws each), with 34 free and 11 fixed elasticities. The
+directional ensembles use seeds `91000 + 10 f` at the physiological endpoint and
+`92000 + 10 f` at the proliferative endpoint, with 126 and 124 free elasticities.
+
+Figure provenance (`FIGURE_PROVENANCE.json`). The fifteen numerical figures are
+generated from 39 canonical inputs and 4 derived inputs, all checked by SHA256.
+`ARTICLE_FIGURE_MAP.json` relates them, and the network schematic, to the figure
+files of the revised article.
+
 ## Static release integrity
 
 `python code/verify_release.py` verifies:
 
-- no manuscript/submission `.tex`, `.pdf`, `.bib`, `.doc`, or `.docx` files;
-- presence of the three source SBML files and v1.0.1 audit scripts/data;
-- `VERSION == 1.0.1`;
-- all entries in `SHA256SUMS_v1.0.1.txt`.
+- no manuscript/submission `.tex`, `.pdf`, `.bib`, `.doc`, or `.docx` files outside `build/`;
+- presence of the three source SBML files and of the v1.0.1 and v1.0.2 programs and data;
+- `VERSION == 1.0.2`;
+- all entries in `SHA256SUMS_v1.0.2.txt`, and those of `SHA256SUMS_v1.0.1.txt` for files not updated in v1.0.2.

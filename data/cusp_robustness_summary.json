@@ -1,0 +1,58 @@
+{
+  "input_sha256": {
+    "rho_branch.csv": "48f21b565fa2398fe4e5ef2e332b5a2360a585accd68437611b83025d2f5ddeb",
+    "rho0_cusp_q3n3.csv": "aff0b367a412c1d89e7a6563348c7d66be743eb1dabac44c935c6093822c8823"
+  },
+  "reference_representation": "PCHIP(SAM)",
+  "reference": {
+    "representation": "PCHIP(SAM)",
+    "rho0_cusp": 0.08180259323371315,
+    "Y_cusp": 0.8813154699887776,
+    "a_cusp": 2.007110174251734,
+    "rho_cusp": 0.4063635467156738,
+    "SAM_cusp_uM": 55.94194879015702,
+    "A_cusp": 0.43802145076290855,
+    "F": 9.054382884876175e-82,
+    "F_Y": -6.921821786069794e-88,
+    "F_YY": -1.4352580893255545e-87,
+    "F_YYY": -4.8037334939391645,
+    "F_a": 0.19725228213036072,
+    "F_rho0": 3.699032030353117,
+    "F_Ya": 0.4433530701736929,
+    "F_Yrho0": 4.197171337977556,
+    "unfolding_determinant": -0.8120755824196705,
+    "rho_segment_left": 0.4,
+    "rho_segment_right": 0.41,
+    "rho0_segment_left": 0.08,
+    "rho0_segment_right": 0.09
+  },
+  "max_interpolant_spread": {
+    "rho0_cusp": 1.8937498137694408e-07,
+    "Y_cusp": 5.511507486799516e-05,
+    "a_cusp": 3.569680776305262e-06,
+    "F_YYY": 0.16387511535324162,
+    "unfolding_determinant": 1.4760966998705882e-06
+  },
+  "F_YYY_range_all_interpolants": [
+    -4.945829893661794,
+    -4.7819547783085525
+  ],
+  "unfolding_determinant_range_all_interpolants": [
+    -0.8120768356852781,
+    -0.8120753595885782
+  ],
+  "single_segment_step_window_h": [
+    0.0001,
+    0.001
+  ],
+  "F_YYY_range_single_segment_step_window": [
+    -4.803753691125666,
+    -4.803629253628317
+  ],
+  "unfolding_step_range_hrho0_2e-7_to_1e-4": [
+    -0.8120760260459958,
+    -0.8120754507337402
+  ],
+  "classification": "nondegenerate codimension-two cusp of the reduced scalar problem; robust to tested derivative steps and smooth branch representations",
+  "note": "Residuals below numerical display precision certify the solved interpolated representation, not a rigorous error bound for the underlying kinetic branch."
+}

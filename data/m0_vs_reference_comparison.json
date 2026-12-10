@@ -1,0 +1,17 @@
+{
+  "m0": {
+    "a_down": 3.3233658431238973,
+    "a_up": 3.4089393370337833,
+    "width": 0.085573493909886
+  },
+  "reference_m_0p680208": {
+    "a_down": 2.723623047,
+    "a_up": 3.1086493312,
+    "width": 0.3850262842000003
+  },
+  "metabolic_feedback_effect": {
+    "lower_fold_decrease": 0.5997427961238975,
+    "upper_fold_decrease": 0.3002900058337832,
+    "width_ratio_reference_over_m0": 4.499363840460411
+  }
+}

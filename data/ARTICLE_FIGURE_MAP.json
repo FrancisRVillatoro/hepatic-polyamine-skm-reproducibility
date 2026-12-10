@@ -1,0 +1,150 @@
+{
+  "description": "Correspondence between the figure files of the revised article (Figs. 1-10 of the main text and Figs. S1-S6 of Online Resource 1) and the programs of this repository. In the revised article the network schematic is Fig. 1, so the generator outputs Fig1-Fig9 appear as Figs. 2-10.",
+  "generator_record": "data/FIGURE_PROVENANCE.json",
+  "figures": [
+    {
+      "article_file": "Fig1.pdf",
+      "content": "network schematic",
+      "producer": "code/make_fig1_network.py",
+      "generator_output": null,
+      "sha256": "f58015d5b09b2b2b43de9d67c976cff02ea6c558ffd413d11a894e6908034688",
+      "identical_to_generator_record": null,
+      "note": "Box-and-arrow drawing made with Matplotlib 3.11.2 and the Liberation Sans font. The PDF stores its creation date, so a new run gives the same drawing in a file with different bytes."
+    },
+    {
+      "article_file": "Fig2.pdf",
+      "content": "structural-kinetic portrait of the polyamine module",
+      "producer": "code/make_bmb_figures.py",
+      "generator_output": "Fig1.pdf",
+      "sha256": "11cebc6436c8176486ded9a22e7f9447d5fd87eedea520af879aede985483bac",
+      "identical_to_generator_record": true,
+      "note": null
+    },
+    {
+      "article_file": "Fig3.pdf",
+      "content": "physiological-to-proliferative continuation",
+      "producer": "code/make_bmb_figures.py",
+      "generator_output": "Fig2.pdf",
+      "sha256": "0178cd0754853972054797552a15f47a5ac0d61ecb4dea7f43b67122e8ae0e3f",
+      "identical_to_generator_record": true,
+      "note": null
+    },
+    {
+      "article_file": "Fig4.pdf",
+      "content": "substrate gains under three MAT-capacity conventions",
+      "producer": "code/make_bmb_figures.py",
+      "generator_output": "Fig3.pdf",
+      "sha256": "3aa71a8e9e1e343ba273c9add25e1ffe0abe75484943a5c224ee8314cd26a6fa",
+      "identical_to_generator_record": true,
+      "note": null
+    },
+    {
+      "article_file": "Fig5.pdf",
+      "content": "methionine-input continuation at the proliferative endpoint",
+      "producer": "code/make_bmb_figures.py",
+      "generator_output": "Fig4.pdf",
+      "sha256": "192e8c16feb7ce998fccb4f10a8cf03d74ca314762771d842962eea90b467868",
+      "identical_to_generator_record": true,
+      "note": null
+    },
+    {
+      "article_file": "Fig6.pdf",
+      "content": "high-SAM scaling at the physiological boundary",
+      "producer": "code/make_bmb_figures.py",
+      "generator_output": "Fig5.pdf",
+      "sha256": "bf040e76552c093b5c076adfbb98ffb6bbca5e7f6b13314e6bfddeb7858d2ca8",
+      "identical_to_generator_record": true,
+      "note": null
+    },
+    {
+      "article_file": "Fig7.pdf",
+      "content": "factorial effects",
+      "producer": "code/make_bmb_figures.py",
+      "generator_output": "Fig6.pdf",
+      "sha256": "80a42fb8f5fea9437cd4ac96ccd3002ad0ef92382c24dbb507c70fd6d08ee897",
+      "identical_to_generator_record": true,
+      "note": null
+    },
+    {
+      "article_file": "Fig8.pdf",
+      "content": "MAT isozyme identity versus nominal capacity",
+      "producer": "code/make_bmb_figures.py",
+      "generator_output": "Fig7.pdf",
+      "sha256": "148a6eb58e7a27ee7d91014b5c7ba4ca4391fd82b70029b313f52d2cb2202899",
+      "identical_to_generator_record": true,
+      "note": null
+    },
+    {
+      "article_file": "Fig9.pdf",
+      "content": "equilibrium branches and fold gains of the regulatory extension",
+      "producer": "code/make_bmb_figures.py",
+      "generator_output": "Fig8.pdf",
+      "sha256": "d72e4833c979f9178f98d10cfd9bc8a7d6c5cd4536de781b2c5c36981254d551",
+      "identical_to_generator_record": true,
+      "note": null
+    },
+    {
+      "article_file": "Fig10.pdf",
+      "content": "full-system pseudo-arclength continuation",
+      "producer": "code/make_bmb_figures.py",
+      "generator_output": "Fig9.pdf",
+      "sha256": "e81569054712648f962f83c1e6a576bea41f622c2568d3b571bdf13514acf5ee",
+      "identical_to_generator_record": true,
+      "note": null
+    },
+    {
+      "article_file": "FigS1.pdf",
+      "content": "fold-gain sensitivity",
+      "producer": "code/make_bmb_figures.py",
+      "generator_output": "FigS1.pdf",
+      "sha256": "80e677a4800d0b14a3d212195ed45819773a366025789e23edcfe6e1096afa73",
+      "identical_to_generator_record": true,
+      "note": null
+    },
+    {
+      "article_file": "FigS2.pdf",
+      "content": "full-system branch and timescale sensitivity",
+      "producer": "code/make_bmb_figures.py",
+      "generator_output": "FigS2.pdf",
+      "sha256": "6e6ac0e030de76dffa8a2276a4842c42b3dcaa1243278a5a5f228a2a4bda5647",
+      "identical_to_generator_record": true,
+      "note": null
+    },
+    {
+      "article_file": "FigS3.pdf",
+      "content": "stability under alternative reprogramming paths",
+      "producer": "code/make_bmb_figures.py",
+      "generator_output": "FigS3.pdf",
+      "sha256": "25bb76840c8f3f13d29c28d880dd30e3ac28c459a76588cbda597fd7c35f8e52",
+      "identical_to_generator_record": false,
+      "note": "The file of the Online Resource was re-saved with Inkscape 1.4.4 on 4 October 2026 after the legend of panel (a) was moved by hand; the page size changed from 493.2 x 226.8 pt to 494 x 227 pt. The plotted data are those of the generator output recorded in data/FIGURE_PROVENANCE.json."
+    },
+    {
+      "article_file": "FigS4.pdf",
+      "content": "directional flux decomposition",
+      "producer": "code/make_bmb_figures.py",
+      "generator_output": "FigS4.pdf",
+      "sha256": "1183b027c3861e2fc7484771e24964fade400d1bc7b3ab87164f6e5356cb4af0",
+      "identical_to_generator_record": true,
+      "note": null
+    },
+    {
+      "article_file": "FigS5.pdf",
+      "content": "finite-rate hysteresis",
+      "producer": "code/make_bmb_figures.py",
+      "generator_output": "FigS5.pdf",
+      "sha256": "9636fc8b91b337ed11eb290b2300f216db9ebd27e001db0c448b79b7c2073708",
+      "identical_to_generator_record": true,
+      "note": null
+    },
+    {
+      "article_file": "FigS6.pdf",
+      "content": "native physiological feeding cycle",
+      "producer": "code/make_bmb_figures.py",
+      "generator_output": "FigS6.pdf",
+      "sha256": "71cb2f1f52e58bc39fdc7665d75f76e410352f46a788008a1dadff62ebc8d9db",
+      "identical_to_generator_record": true,
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "producer": "prepare_figure_inputs.py",
+  "producer_sha256": "2fe27540f9335cafc3973beb6d1c1cb894e7a3d632a258cffca58ff24c162630",
+  "source_sha256": {
+    "source_code/audit_BIOMD0000000190.py": "48475d08eabe0323f0fe474762363cde1017ad67e9325fc5e2b8ed3192ed7b15",
+    "source_code/BIOMD0000000190_url.xml": "e0087d22a559278e556941d4b95014f7c9ef45d642f848c3d1fbf8785fd3b83d",
+    "data/native_meal_cycle_day26_keypoints.csv": "f6455094477802f1de8d69fa64bc75cc38cd512cffb6ea16651dc03497fd01b5",
+    "data/native_meal_cycle_summary_v10_2.json": "e9d66edc99775799c4476414dd7da2f078f2300a192eb4a638e13e05b65e210a"
+  },
+  "files": {
+    "derived/skm_participation_2006.csv": {
+      "sha256": "db412a553900b7cff5cc981f9199aa0894a000ebf4c87b6cb1f3e9bfa59b1650",
+      "method": "deterministic recomputation from original SBML; full 11-state participation diagnostic; no Monte Carlo"
+    },
+    "derived/participation_diagnostic.json": {
+      "sha256": "1f5824b2d4c4cf2d796607d9143e2ccea16aa37b15ce4b07dff2503c0a611c0d",
+      "method": "diagnostics of the recomputation above"
+    },
+    "derived/native_meal_intervals.csv": {
+      "sha256": "f533b89e5ed904a2c8c30f4ae360c09bb53a53df211056093d93ad66e01dbc9c",
+      "method": "piecewise-constant intervals copied algorithmically from archived schedule JSON; pointwise discontinuity values do not lengthen meals"
+    },
+    "derived/native_meal_plot_samples.csv": {
+      "sha256": "52a38b4d723f7d4c82379ec273bc24477864ef877d2c85a477d79a04e813790d",
+      "method": "49 archived half-hour SAM samples plus the separately archived maximum; sorted by time; no new integration or interpolation"
+    }
+  }
+}

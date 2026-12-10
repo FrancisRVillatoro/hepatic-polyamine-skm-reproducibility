@@ -1,15 +1,16 @@
 {
   "title": "Reproducibility code and data for structural kinetic analysis of hepatic polyamine metabolism",
   "upload_type": "software",
-  "description": "Python code, three BioModels SBML inputs, and derived numerical data supporting structural-kinetic, substrate-gain, MAT-capacity/throughput control, continuation, robustness, asymptotic substrate-saturation, compatibility-space spectral, native meal-cycle, and regulatory-bistability analyses of hepatic polyamine metabolism. This archive is a reproducibility object only and does not contain the article manuscript or supplementary material.",
+  "description": "Python code, three BioModels SBML inputs, and derived numerical data supporting structural-kinetic, substrate-gain, MAT-capacity/throughput control, continuation, robustness, asymptotic substrate-saturation, compatibility-space spectral, fold-simplicity, cusp-robustness, null-feedback, ensemble-specification, factorial-interaction, figure-provenance, native meal-cycle, and regulatory-bistability analyses of hepatic polyamine metabolism, together with the script that draws the network schematic of the article. This archive is a reproducibility object only and does not contain the article manuscript or supplementary material.",
   "creators": [
     {
       "name": "Villatoro, Francisco R.",
-      "affiliation": "Universidad de Málaga"
+      "affiliation": "Universidad de Málaga",
+      "orcid": "0000-0003-4314-6213"
     }
   ],
   "access_right": "open",
-  "license": "MIT",
+  "license": "mit",
   "keywords": [
     "polyamine metabolism",
     "S-adenosylmethionine",
@@ -17,5 +18,5 @@
     "pseudo-arclength continuation",
     "bistability"
   ],
-  "notes": "Release v1.0.1 consolidates the post-v1.0.0 manuscript audits: compatibility-space spectral projection near the high-SAM tail, reduced-cusp nondegeneracy, root-specific numerical spread of the simple-pole boundary, and the native physiological meal-cycle control. It also corrects the sign notation of B1 in the validation text. Manuscript and supplementary article files are intentionally excluded. BioModels SBML inputs are CC0; see THIRD_PARTY_NOTICES.md."
+  "notes": "Release v1.0.2 accompanies the revised version of the article. It preserves the v1.0.1 source-model core and adds the final fold-simplicity, multiprecision high-SAM spectral-sign, cusp-robustness, null-feedback, ensemble-specification, and canonical-data figure-provenance audits, the script that draws the network schematic, the arithmetic of the factorial interaction contrasts, and a runner that recreates the working layout of the final-audit scripts. data/ARTICLE_FIGURE_MAP.json relates the figure files of the revised article to the programs of the repository. Manuscript and supplementary article files remain intentionally excluded. BioModels SBML inputs are CC0; see THIRD_PARTY_NOTICES.md."
 }

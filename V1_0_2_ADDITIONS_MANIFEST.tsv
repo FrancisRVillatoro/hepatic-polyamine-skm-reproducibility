@@ -1,0 +1,45 @@
+path	category	purpose
+.gitignore	release_metadata	ignore the build/ working folder of the v1.0.2 runner
+.zenodo.json	release_metadata	v1.0.2 Zenodo deposition metadata
+AI_ASSISTANCE.md	release_metadata	AI-assistance disclosure including the v1.0.2 additions
+CITATION.cff	release_metadata	v1.0.2 citation metadata with the concept DOI
+GITHUB_RELEASE_v1.0.2.md	release_metadata	release notes
+README.md	release_metadata	document the v1.0.2 programs, runner, and figure map
+RELEASE_CHECKLIST.md	release_metadata	GitHub-to-Zenodo v1.0.2 checklist
+SHA256SUMS_v1.0.2.txt	release_metadata	checksums of the v1.0.2 additions and updated files
+VALIDATION.md	release_metadata	validation record including the v1.0.2 final audits
+VERSION	release_metadata	version marker 1.0.2
+code/cusp_robustness_audit.py	code_or_source_input	reduced-cusp derivative-step and interpolant audit
+code/double_coordinate_sign_sweep.py	code_or_source_input	double-precision coordinate and step sweeps of the high-SAM sign
+code/ensemble_specification_audit.py	code_or_source_input	machine-readable SKM ensemble specification
+code/factorial_interactions.py	code_or_source_input	factorial interaction contrasts from the archived equilibria
+code/figure_data.py	code_or_source_input	checksum-verified access to the figure inputs
+code/fold_zero_simplicity_audit.py	code_or_source_input	simple-zero audit at the two regulatory folds
+code/high_sam_tail_sign_audit.py	code_or_source_input	80-digit high-SAM spectral-sign audit
+code/m0_null_control_audit.py	code_or_source_input	analytic and full-system null control at m=0
+code/make_bmb_figures.py	code_or_source_input	canonical-data generator of the 15 numerical figures
+code/make_fig1_network.py	code_or_source_input	network schematic, Fig. 1 of the revised article
+code/prepare_figure_inputs.py	code_or_source_input	derived figure inputs: 2006 participation diagnostic and meal schedule
+code/run_v1_0_2_audits.py	code_or_source_input	runner that stages, reruns, and compares the v1.0.2 programs
+code/verify_release.py	code_or_source_input	static v1.0.2 integrity check
+data/ARTICLE_FIGURE_MAP.json	derived_data	map between the figure files of the revised article and the programs
+data/CANONICAL_INPUTS.json	derived_data	checksummed canonical figure inputs
+data/DERIVED_INPUTS.json	derived_data	checksummed derived figure inputs and their producer
+data/FIGURE_PROVENANCE.json	derived_data	provenance record of the figure generator run
+data/cusp_derivative_step_sweep.csv	derived_data	cusp third derivative versus differentiation step
+data/cusp_interpolant_sensitivity.csv	derived_data	cusp location and invariants for four branch interpolants
+data/cusp_robustness_summary.json	derived_data	cusp robustness summary
+data/cusp_unfolding_step_sweep.csv	derived_data	cusp unfolding determinant versus differentiation step
+data/double_coordinate_basis_sweep.csv	derived_data	high-SAM sign over 48 coordinate choices
+data/double_h_sweep.csv	derived_data	high-SAM sign versus complex-step increment
+data/ensemble_sampling_specification.csv	derived_data	specification of the 2006 and directional ensembles
+data/fold_zero_simplicity_audit.csv	derived_data	fold-simplicity results per fold
+data/fold_zero_simplicity_audit.json	derived_data	fold-simplicity summary
+data/m0_null_control_a3p36.csv	derived_data	three equilibria of the m=0 control at a=3.36
+data/m0_null_control_folds.csv	derived_data	folds of the m=0 control
+data/m0_null_control_summary.json	derived_data	m=0 null-control summary
+data/m0_vs_reference_comparison.json	derived_data	folds at m=0 compared with those at m=0.680208
+data/released_point_residuals.csv	derived_data	residuals of the archived cusp point
+data/tail_sign_audit_summary.json	derived_data	summary of the high-SAM sign audits
+requirements-lock.txt	release_metadata	exact dependency versions, adding mpmath
+requirements.txt	release_metadata	dependency ranges, adding mpmath

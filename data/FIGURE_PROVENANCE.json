@@ -1,0 +1,1204 @@
+{
+  "canonical_release": "v1.0.1",
+  "canonical_commit": "c0520d8b5e5542f4477c59f213d8b1accd2a9d9d",
+  "source_width_mm": 174.0,
+  "final_insertion_width_mm": 129.213,
+  "target_scale": 0.742603448275862,
+  "generator_sha256": "e34950c0e13b50946758fa9cab0fa35f6d3e392236b84b373ee3ecddc756db8c",
+  "figures": [
+    {
+      "name": "Fig1",
+      "sha256": "11cebc6436c8176486ded9a22e7f9447d5fd87eedea520af879aede985483bac"
+    },
+    {
+      "name": "Fig2",
+      "sha256": "0178cd0754853972054797552a15f47a5ac0d61ecb4dea7f43b67122e8ae0e3f"
+    },
+    {
+      "name": "Fig3",
+      "sha256": "3aa71a8e9e1e343ba273c9add25e1ffe0abe75484943a5c224ee8314cd26a6fa"
+    },
+    {
+      "name": "Fig4",
+      "sha256": "192e8c16feb7ce998fccb4f10a8cf03d74ca314762771d842962eea90b467868"
+    },
+    {
+      "name": "Fig5",
+      "sha256": "bf040e76552c093b5c076adfbb98ffb6bbca5e7f6b13314e6bfddeb7858d2ca8"
+    },
+    {
+      "name": "Fig6",
+      "sha256": "80a42fb8f5fea9437cd4ac96ccd3002ad0ef92382c24dbb507c70fd6d08ee897"
+    },
+    {
+      "name": "Fig7",
+      "sha256": "148a6eb58e7a27ee7d91014b5c7ba4ca4391fd82b70029b313f52d2cb2202899"
+    },
+    {
+      "name": "Fig8",
+      "sha256": "d72e4833c979f9178f98d10cfd9bc8a7d6c5cd4536de781b2c5c36981254d551"
+    },
+    {
+      "name": "Fig9",
+      "sha256": "e81569054712648f962f83c1e6a576bea41f622c2568d3b571bdf13514acf5ee"
+    },
+    {
+      "name": "FigS1",
+      "sha256": "80e677a4800d0b14a3d212195ed45819773a366025789e23edcfe6e1096afa73"
+    },
+    {
+      "name": "FigS2",
+      "sha256": "6e6ac0e030de76dffa8a2276a4842c42b3dcaa1243278a5a5f228a2a4bda5647"
+    },
+    {
+      "name": "FigS3",
+      "sha256": "8c583bec07ca093387a34ee9a5aea12c943d06aede00d5999e1f41984dda4b63"
+    },
+    {
+      "name": "FigS4",
+      "sha256": "1183b027c3861e2fc7484771e24964fade400d1bc7b3ab87164f6e5356cb4af0"
+    },
+    {
+      "name": "FigS5",
+      "sha256": "9636fc8b91b337ed11eb290b2300f216db9ebd27e001db0c448b79b7c2073708"
+    },
+    {
+      "name": "FigS6",
+      "sha256": "71cb2f1f52e58bc39fdc7665d75f76e410352f46a788008a1dadff62ebc8d9db"
+    }
+  ],
+  "data_lineage": [
+    {
+      "figure": "Fig1",
+      "panel_or_series": "a",
+      "sources": [
+        {
+          "path": "derived/skm_participation_2006.csv",
+          "sha256": "db412a553900b7cff5cc981f9199aa0894a000ebf4c87b6cb1f3e9bfa59b1650"
+        }
+      ],
+      "operation": "Select participation > 1e-3; sort descending; rename labels only.",
+      "rows": 8,
+      "columns": [
+        "state",
+        "equilibrium",
+        "participation",
+        "label"
+      ],
+      "plotted_table": "plot_data/Fig1_a.csv",
+      "plotted_sha256": "0c128e2e79f69a9aafead7628f7c5f05d2d5997c8770f84bbd05e5326e5d4975"
+    },
+    {
+      "figure": "Fig1",
+      "panel_or_series": "b",
+      "sources": [
+        {
+          "path": "data/skm_robustness.csv",
+          "sha256": "67b67f063b902fb9da319a97b40c167186736d48c29b1de06b87a0b7e7e7b024"
+        }
+      ],
+      "operation": "Select anchored ensemble; retain all five envelope factors.",
+      "rows": 5,
+      "columns": [
+        "ensemble",
+        "factor",
+        "n",
+        "p_stable",
+        "p_real_instability",
+        "p_complex_instability",
+        "alpha_q01",
+        "alpha_median",
+        "alpha_q99"
+      ],
+      "plotted_table": "plot_data/Fig1_b.csv",
+      "plotted_sha256": "bd833d2dae82585711c577a9ef9ffaceaab7cc3a9e23e45330d04eaaa71fb8a6"
+    },
+    {
+      "figure": "Fig2",
+      "panel_or_series": "abc",
+      "sources": [
+        {
+          "path": "data/rho_branch.csv",
+          "sha256": "48f21b565fa2398fe4e5ef2e332b5a2360a585accd68437611b83025d2f5ddeb"
+        }
+      ],
+      "operation": "All 101 rows; independent ODC/SAMDC elasticity columns; markers subsampled, lines not subsampled.",
+      "rows": 101,
+      "columns": [
+        "rho",
+        "SAM_uM",
+        "Putrescine_uM",
+        "Spermidine_uM",
+        "Spermine_uM",
+        "dcSAM_uM",
+        "Vmax_ODC",
+        "Vmax_SSAT",
+        "Vmax_SAMDC",
+        "Antz",
+        "spectral_abscissa_per_h",
+        "polyamine_pair_real_per_h",
+        "polyamine_pair_imag_per_h",
+        "antz_mode_real_per_h",
+        "theta_ODCsyn_SAM",
+        "theta_SAMDCsyn_SAM",
+        "residual_scaled_max"
+      ],
+      "plotted_table": "plot_data/Fig2_abc.csv",
+      "plotted_sha256": "1df13f64fa129119d2d0db7987f03ea5fd3812a4344af2939b74babc2a365436"
+    },
+    {
+      "figure": "Fig3",
+      "panel_or_series": "published",
+      "sources": [
+        {
+          "path": "data/mat_control_gains_published.csv",
+          "sha256": "6b61b1e6a8fd9433cd01edad2fab71423191d49b5beceadb7a6cb6873d271835"
+        }
+      ],
+      "operation": "All 21 input rows; G_Met and G_AA plotted without interpolation.",
+      "rows": 21,
+      "columns": [
+        "policy",
+        "rho",
+        "MATII_Vmax_cap",
+        "SAM",
+        "met",
+        "Put",
+        "Spd",
+        "Spm",
+        "G_Met",
+        "G_AA",
+        "alpha",
+        "residual",
+        "solver_ok"
+      ],
+      "plotted_table": "plot_data/Fig3_published.csv",
+      "plotted_sha256": "dcdd17359ad390787397027f6e4c6b6c5c3ad9b2757c4b6fbee2e6faebb7cf3e"
+    },
+    {
+      "figure": "Fig3",
+      "panel_or_series": "constant-total",
+      "sources": [
+        {
+          "path": "data/mat_control_gains_constant-total.csv",
+          "sha256": "f375220e1735625f6860437b54914dfb052c77b2baaf34f7b4d546a15ac583f9"
+        }
+      ],
+      "operation": "All 21 input rows; G_Met and G_AA plotted without interpolation.",
+      "rows": 21,
+      "columns": [
+        "policy",
+        "rho",
+        "MATII_Vmax_cap",
+        "SAM",
+        "met",
+        "Put",
+        "Spd",
+        "Spm",
+        "G_Met",
+        "G_AA",
+        "alpha",
+        "residual",
+        "solver_ok"
+      ],
+      "plotted_table": "plot_data/Fig3_constant-total.csv",
+      "plotted_sha256": "7b6bc82a1c6843f83f19ae3655df537060929aaf807c5b675182e5af8266d62b"
+    },
+    {
+      "figure": "Fig3",
+      "panel_or_series": "flux-matched",
+      "sources": [
+        {
+          "path": "data/mat_control_gains_flux-matched.csv",
+          "sha256": "44036df554995745314ee6c00b0d13dbe82dd547eae5ff479afd12cbf3abc542"
+        }
+      ],
+      "operation": "All 21 input rows; G_Met and G_AA plotted without interpolation.",
+      "rows": 21,
+      "columns": [
+        "policy",
+        "rho",
+        "MATII_Vmax_cap",
+        "SAM",
+        "met",
+        "Put",
+        "Spd",
+        "Spm",
+        "G_Met",
+        "G_AA",
+        "alpha",
+        "residual",
+        "solver_ok"
+      ],
+      "plotted_table": "plot_data/Fig3_flux-matched.csv",
+      "plotted_sha256": "59e97f1ffbb2096ec821ec5592d06b404c0382fa7c71dc12fe659f9852ec61d8"
+    },
+    {
+      "figure": "Fig4",
+      "panel_or_series": "published",
+      "sources": [
+        {
+          "path": "data/mat_control_methionine_palc_published.csv",
+          "sha256": "0b72022dbbf82de373418e18f8e82b4fae79167ba87193f233b71a53994b00e2"
+        }
+      ],
+      "operation": "All continuation rows in stored order; no interpolant.",
+      "rows": 24,
+      "columns": [
+        "policy",
+        "rho",
+        "s",
+        "mu",
+        "b_met",
+        "SAM",
+        "met",
+        "tlogmu",
+        "alpha",
+        "residual",
+        "ds"
+      ],
+      "plotted_table": "plot_data/Fig4_published.csv",
+      "plotted_sha256": "b94f40c7e8498ba2d9b0c746407782186733721f52cf8b1887c2edfc8758fbc2"
+    },
+    {
+      "figure": "Fig4",
+      "panel_or_series": "constant-total",
+      "sources": [
+        {
+          "path": "data/mat_control_methionine_palc_constant-total.csv",
+          "sha256": "b04cb0670914cc267e7093d5eb04bbc2b88867e72a956e60f90ae05f08756b90"
+        }
+      ],
+      "operation": "All continuation rows in stored order; no interpolant.",
+      "rows": 75,
+      "columns": [
+        "policy",
+        "rho",
+        "s",
+        "mu",
+        "b_met",
+        "SAM",
+        "met",
+        "tlogmu",
+        "alpha",
+        "residual",
+        "ds"
+      ],
+      "plotted_table": "plot_data/Fig4_constant-total.csv",
+      "plotted_sha256": "2698857e1003d806cab9001fa5f0d37c6cf827477dc79d882f1fb7e47f0703c0"
+    },
+    {
+      "figure": "Fig4",
+      "panel_or_series": "flux-matched",
+      "sources": [
+        {
+          "path": "data/mat_control_methionine_palc_flux-matched.csv",
+          "sha256": "667ca78f0560c8715b63691a4b939aacd37b1a7ee3e49d47fcfa765024baf738"
+        }
+      ],
+      "operation": "All continuation rows in stored order; no interpolant.",
+      "rows": 27,
+      "columns": [
+        "policy",
+        "rho",
+        "s",
+        "mu",
+        "b_met",
+        "SAM",
+        "met",
+        "tlogmu",
+        "alpha",
+        "residual",
+        "ds"
+      ],
+      "plotted_table": "plot_data/Fig4_flux-matched.csv",
+      "plotted_sha256": "e936cd8cb4e53a201b6c3512a5375a8f1253f95d7880f74f7dd4d5698b082ae3"
+    },
+    {
+      "figure": "Fig5",
+      "panel_or_series": "points",
+      "sources": [
+        {
+          "path": "data/sam_asymptotic_conditional_branch.csv",
+          "sha256": "12e3670bccdcdbc31af985ddd207edf92e5fbfc2098209cc8a37a5faa7c3d346"
+        },
+        {
+          "path": "data/sam_asymptotic_summary.csv",
+          "sha256": "ad615734d781bbb52f030c59aa77abc72b122aeebb7ac9df24bcd5ef0e93e0e8"
+        }
+      ],
+      "operation": "x=1/SAM; y=mu_inf_fit-mu; use archived fit, do not refit.",
+      "rows": 11,
+      "columns": [
+        "inverse_SAM",
+        "delta_mu"
+      ],
+      "plotted_table": "plot_data/Fig5_points.csv",
+      "plotted_sha256": "c2312e5d1e4512aac8b388f7c0a2563f5293a888e1a8eade1929e9a5aacb9f9e"
+    },
+    {
+      "figure": "Fig5",
+      "panel_or_series": "fit",
+      "sources": [
+        {
+          "path": "data/sam_asymptotic_summary.csv",
+          "sha256": "ad615734d781bbb52f030c59aa77abc72b122aeebb7ac9df24bcd5ef0e93e0e8"
+        },
+        {
+          "path": "data/sam_asymptotic_conditional_branch.csv",
+          "sha256": "12e3670bccdcdbc31af985ddd207edf92e5fbfc2098209cc8a37a5faa7c3d346"
+        }
+      ],
+      "operation": "Evaluate archived C_fit*x**p_fit on a display grid; not a new fitted result.",
+      "rows": 200,
+      "columns": [
+        "inverse_SAM",
+        "delta_mu"
+      ],
+      "plotted_table": "plot_data/Fig5_fit.csv",
+      "plotted_sha256": "1d290e9bc3524c26b3a9f9875e4f243c9eb64b988b1a58bd921b40844c30bdaf"
+    },
+    {
+      "figure": "Fig6",
+      "panel_or_series": "a",
+      "sources": [
+        {
+          "path": "data/factorial_effects_metabolites.csv",
+          "sha256": "dcc4ed4ac401887366a8dd12ccf491b4692afaee05b4cd4903c9edcc62964184"
+        }
+      ],
+      "operation": "Use archived factorial effects, including archived interaction normalization.",
+      "rows": 4,
+      "columns": [
+        "Unnamed: 0",
+        "SAM",
+        "Put",
+        "Spd",
+        "Spm"
+      ],
+      "plotted_table": "plot_data/Fig6_a.csv",
+      "plotted_sha256": "8f2ddd8ba3f0b8b146e6b33579e9fb055d2979bcc1c05ab3f401f566eda8a4e8"
+    },
+    {
+      "figure": "Fig6",
+      "panel_or_series": "b",
+      "sources": [
+        {
+          "path": "data/factorial_effects_stability.csv",
+          "sha256": "05a719592a47aab84ca2d377a3c846568a5d4571cf1a4147693ac16fbec0614d"
+        }
+      ],
+      "operation": "Use archived spectral effects.",
+      "rows": 4,
+      "columns": [
+        "Unnamed: 0",
+        "spectral_abscissa_effect_per_h"
+      ],
+      "plotted_table": "plot_data/Fig6_b.csv",
+      "plotted_sha256": "0099f27219f8467482f3a37e4429f476c56536d632609c4026a7ab1e982fc930"
+    },
+    {
+      "figure": "Fig7",
+      "panel_or_series": "original_MAT_only",
+      "sources": [
+        {
+          "path": "data/audit_control_sweeps.csv",
+          "sha256": "478efdc1bb5b5bf708b61a8f1262fa1f305d72f75fdb9b3f32ea515d09a738c1"
+        }
+      ],
+      "operation": "Filter by exact control name; sort by r; keep all 21 rows.",
+      "rows": 21,
+      "columns": [
+        "name",
+        "r",
+        "rM",
+        "rF",
+        "rH",
+        "MAT_total",
+        "SAM",
+        "Put",
+        "Spd",
+        "Spm",
+        "alpha",
+        "residual"
+      ],
+      "plotted_table": "plot_data/Fig7_original_MAT_only.csv",
+      "plotted_sha256": "ee6946c7710d7f04b8c7e04c674ac7e82356a78a0380841345d2fa8ff1bd8c4f"
+    },
+    {
+      "figure": "Fig7",
+      "panel_or_series": "constant_total_MAT_only",
+      "sources": [
+        {
+          "path": "data/audit_control_sweeps.csv",
+          "sha256": "478efdc1bb5b5bf708b61a8f1262fa1f305d72f75fdb9b3f32ea515d09a738c1"
+        }
+      ],
+      "operation": "Filter by exact control name; sort by r; keep all 21 rows.",
+      "rows": 21,
+      "columns": [
+        "name",
+        "r",
+        "rM",
+        "rF",
+        "rH",
+        "MAT_total",
+        "SAM",
+        "Put",
+        "Spd",
+        "Spm",
+        "alpha",
+        "residual"
+      ],
+      "plotted_table": "plot_data/Fig7_constant_total_MAT_only.csv",
+      "plotted_sha256": "ff4373e168ff03dded5408f1e2151be6d1f6021efb3ddc49e43460713bdc41da"
+    },
+    {
+      "figure": "Fig8",
+      "panel_or_series": "ab",
+      "sources": [
+        {
+          "path": "data/q3n3_empirical_bifurcation_branch.csv",
+          "sha256": "4a6d2ee1938a1471ea4f8ce9c25cf2de92e77dd166264558a298a997529d103e"
+        }
+      ],
+      "operation": "All 629 archived rows; sort by Y to recover branch order; use archived dF sign; NO interpolation or equilibrium recalculation.",
+      "rows": 629,
+      "columns": [
+        "a",
+        "Y",
+        "rho",
+        "dF"
+      ],
+      "plotted_table": "plot_data/Fig8_ab.csv",
+      "plotted_sha256": "ee2a3246ff63828d64f7e6371416411b5d9c1ae9478c39f8d9c3b60a9592f6c1"
+    },
+    {
+      "figure": "Fig8",
+      "panel_or_series": "full_checks",
+      "sources": [
+        {
+          "path": "data/q3n3_a2p9_full47D.csv",
+          "sha256": "09c3868b519208dafe4dfd74a9f93016c44a617b041a951ce8f756f6f243c86f"
+        }
+      ],
+      "operation": "Use the three archived full-system cross-check states at the documented a=2.9.",
+      "rows": 3,
+      "columns": [
+        "Y",
+        "rho",
+        "SAM_uM",
+        "Putrescine_uM",
+        "Spermidine_uM",
+        "Spermine_uM",
+        "reduced_dF_dY",
+        "dominant_real_per_h",
+        "dominant_imag_per_h"
+      ],
+      "plotted_table": "plot_data/Fig8_full_checks.csv",
+      "plotted_sha256": "6c7ba9dbd3beca84bfecd95c5f7c37a6e902fa3190effa570fc22e6d1e3e42b3"
+    },
+    {
+      "figure": "Fig8",
+      "panel_or_series": "c",
+      "sources": [
+        {
+          "path": "data/empirical_cooperativity_grid.csv",
+          "sha256": "9b6a5a7639cfe7499ec3bbab4a0b1dbe74337e9ba8b4c1c464c9e98ebe52a39f"
+        }
+      ],
+      "operation": "Use all 14 archived positive-fold grid entries; group by n_self.",
+      "rows": 14,
+      "columns": [
+        "q_program",
+        "n_self",
+        "a_SN_on",
+        "rho_SN_on",
+        "E_self_crit"
+      ],
+      "plotted_table": "plot_data/Fig8_c.csv",
+      "plotted_sha256": "bd8e3285384eac03fd5461d61ae9d301633eca334d073ba11ad474bc208f728d"
+    },
+    {
+      "figure": "Fig9",
+      "panel_or_series": "ab",
+      "sources": [
+        {
+          "path": "data/palc47_branch.csv",
+          "sha256": "aeb73de12124d0f05486b3f738799ab21f59a0c396793896f475bc0f7f5f2034"
+        }
+      ],
+      "operation": "All 41 corrected states; order by pseudo-arclength; separate contiguous stable runs.",
+      "rows": 41,
+      "columns": [
+        "a",
+        "Y",
+        "rho",
+        "SAM",
+        "Put",
+        "Spd",
+        "Spm",
+        "dom_real",
+        "dom_imag",
+        "near0_real",
+        "near0_imag",
+        "resnorm",
+        "s",
+        "tb",
+        "ds",
+        "nfev",
+        "stability"
+      ],
+      "plotted_table": "plot_data/Fig9_ab.csv",
+      "plotted_sha256": "dc6e97287e35f1d7ca827405afe7eb4c6dcafb90d7b9eec9578fc202c7e9083b"
+    },
+    {
+      "figure": "Fig9",
+      "panel_or_series": "folds",
+      "sources": [
+        {
+          "path": "data/palc47_folds.csv",
+          "sha256": "2bae642803f0fa7c12a04a5596027ecbede737b5d146e2485bad966d60883721"
+        }
+      ],
+      "operation": "Overlay the two independently archived fold markers; do not use them to connect disconnected runs.",
+      "rows": 2,
+      "columns": [
+        "fold",
+        "s",
+        "a",
+        "Y",
+        "rho",
+        "SAM",
+        "Put",
+        "Spd",
+        "Spm",
+        "dom_real",
+        "near0_real",
+        "direction",
+        "interpretation"
+      ],
+      "plotted_table": "plot_data/Fig9_folds.csv",
+      "plotted_sha256": "34a18cee4d2f38488ce7a72bb9dfb534c3249aa8545f89c84e833bd6b97d3ce8"
+    },
+    {
+      "figure": "FigS1",
+      "panel_or_series": "a",
+      "sources": [
+        {
+          "path": "data/m_sensitivity_q3n3.csv",
+          "sha256": "3d31db3089467c46131554d5ecf71ba746628e6fc332bc0c1746eb5eadd73532"
+        }
+      ],
+      "operation": "All valid two-fold entries; no resampling.",
+      "rows": 46,
+      "columns": [
+        "m",
+        "q",
+        "n",
+        "rho0",
+        "n_saddles",
+        "status",
+        "A",
+        "a_SN_on",
+        "a_SN_off",
+        "Y_SN_on",
+        "Y_SN_off",
+        "rho_SN_on",
+        "rho_SN_off",
+        "SAM_SN_on",
+        "SAM_SN_off",
+        "E_met_on",
+        "E_self_crit",
+        "E_met_off",
+        "E_self_off",
+        "bistable_width"
+      ],
+      "plotted_table": "plot_data/FigS1_a.csv",
+      "plotted_sha256": "a0cc806f1837f01dff021dcf2c5cff81d221d60990cad9395a631ba3a9ba738d"
+    },
+    {
+      "figure": "FigS1",
+      "panel_or_series": "b",
+      "sources": [
+        {
+          "path": "data/rho0_sensitivity_q3n3.csv",
+          "sha256": "9190bbabaf6c8255aa4ccfe0f691e8c66052b7678c0f53dc86be7fd1088d1567"
+        }
+      ],
+      "operation": "All valid two-fold entries; exclude absent fold pairs, not replace with zeros.",
+      "rows": 77,
+      "columns": [
+        "m",
+        "q",
+        "n",
+        "rho0",
+        "n_saddles",
+        "status",
+        "A",
+        "a_SN_on",
+        "a_SN_off",
+        "Y_SN_on",
+        "Y_SN_off",
+        "rho_SN_on",
+        "rho_SN_off",
+        "SAM_SN_on",
+        "SAM_SN_off",
+        "E_met_on",
+        "E_self_crit",
+        "E_met_off",
+        "E_self_off",
+        "bistable_width"
+      ],
+      "plotted_table": "plot_data/FigS1_b.csv",
+      "plotted_sha256": "e147ab18494cbeb52f42210c7fe020089f1fed14a136a01981d3f4cc2fe485df"
+    },
+    {
+      "figure": "FigS1",
+      "panel_or_series": "cusp",
+      "sources": [
+        {
+          "path": "data/rho0_cusp_q3n3.csv",
+          "sha256": "aff0b367a412c1d89e7a6563348c7d66be743eb1dabac44c935c6093822c8823"
+        }
+      ],
+      "operation": "Vertical reference from archived reduced-cusp location; not a new cusp certificate.",
+      "rows": 1,
+      "columns": [
+        "rho0_cusp",
+        "A_cusp",
+        "Y_cusp",
+        "a_cusp",
+        "rho_cusp",
+        "SAM_cusp",
+        "E_met_cusp",
+        "E_self_cusp"
+      ],
+      "plotted_table": "plot_data/FigS1_cusp.csv",
+      "plotted_sha256": "b26abffea9af99e72e998e05a234de423d3a6ea79f8adb367554d6bde766e7c2"
+    },
+    {
+      "figure": "FigS2",
+      "panel_or_series": "a",
+      "sources": [
+        {
+          "path": "data/palc47_branch.csv",
+          "sha256": "aeb73de12124d0f05486b3f738799ab21f59a0c396793896f475bc0f7f5f2034"
+        }
+      ],
+      "operation": "All 41 states; contiguous stable/unstable segments, same as Fig9.",
+      "rows": 41,
+      "columns": [
+        "a",
+        "Y",
+        "rho",
+        "SAM",
+        "Put",
+        "Spd",
+        "Spm",
+        "dom_real",
+        "dom_imag",
+        "near0_real",
+        "near0_imag",
+        "resnorm",
+        "s",
+        "tb",
+        "ds",
+        "nfev",
+        "stability"
+      ],
+      "plotted_table": "plot_data/FigS2_a.csv",
+      "plotted_sha256": "dc6e97287e35f1d7ca827405afe7eb4c6dcafb90d7b9eec9578fc202c7e9083b"
+    },
+    {
+      "figure": "FigS2",
+      "panel_or_series": "b",
+      "sources": [
+        {
+          "path": "data/tauY_branch_summary.csv",
+          "sha256": "0f91e37e2afe781f9e35f57ee87f2c833cc021b43e6548b73be9ff6b7a0d1348"
+        }
+      ],
+      "operation": "All 10 timescales; plot -max_dom_stable and min_dom_unstable as distances from zero.",
+      "rows": 10,
+      "columns": [
+        "tau",
+        "max_dom_stable",
+        "min_dom_unstable",
+        "worst_stable_a",
+        "worst_stable_imag",
+        "closest_unstable_a",
+        "closest_unstable_imag",
+        "max_abs_dom_imag",
+        "stable_points",
+        "unstable_points"
+      ],
+      "plotted_table": "plot_data/FigS2_b.csv",
+      "plotted_sha256": "1df743ab91657ed12856b4f91f5976dce1b4107b20cfbf541748059f47a3a891"
+    },
+    {
+      "figure": "FigS3",
+      "panel_or_series": "diagonal",
+      "sources": [
+        {
+          "path": "data/homotopy_9paths.csv",
+          "sha256": "bcdc2a80033dbbd0a6afc7b45f6e9aa691ed540084259c56dc4602cc537a97dd"
+        }
+      ],
+      "operation": "Select diagonal; all 31 points.",
+      "rows": 31,
+      "columns": [
+        "path",
+        "pM",
+        "pF",
+        "pH",
+        "s",
+        "rM",
+        "rF",
+        "rH",
+        "residual",
+        "alpha",
+        "alpha_imag",
+        "pa_real",
+        "pa_imag",
+        "SAM",
+        "Put",
+        "Spd",
+        "Spm"
+      ],
+      "plotted_table": "plot_data/FigS3_diagonal.csv",
+      "plotted_sha256": "b9c6b9ecac24f376e6f641ffb25b72144ce893c9457252da300df98da1392597"
+    },
+    {
+      "figure": "FigS3",
+      "panel_or_series": "worst",
+      "sources": [
+        {
+          "path": "data/homotopy_9paths.csv",
+          "sha256": "bcdc2a80033dbbd0a6afc7b45f6e9aa691ed540084259c56dc4602cc537a97dd"
+        }
+      ],
+      "operation": "Choose path with largest sampled alpha, then retain all its points: async_2_2_0.5",
+      "rows": 31,
+      "columns": [
+        "path",
+        "pM",
+        "pF",
+        "pH",
+        "s",
+        "rM",
+        "rF",
+        "rH",
+        "residual",
+        "alpha",
+        "alpha_imag",
+        "pa_real",
+        "pa_imag",
+        "SAM",
+        "Put",
+        "Spd",
+        "Spm"
+      ],
+      "plotted_table": "plot_data/FigS3_worst.csv",
+      "plotted_sha256": "414049ae981a9660cbea77be07c0b689e78c46508d76bf90702793f0cd1adc79"
+    },
+    {
+      "figure": "FigS3",
+      "panel_or_series": "envelope",
+      "sources": [
+        {
+          "path": "data/homotopy_9paths.csv",
+          "sha256": "bcdc2a80033dbbd0a6afc7b45f6e9aa691ed540084259c56dc4602cc537a97dd"
+        }
+      ],
+      "operation": "Pointwise min/max over all eight non-diagonal sampled paths; no interpolant.",
+      "rows": 31,
+      "columns": [
+        "s",
+        "min",
+        "max"
+      ],
+      "plotted_table": "plot_data/FigS3_envelope.csv",
+      "plotted_sha256": "3193436a916e3652bb7ee5c9cc7d4b678befa776eb360d24f97af9d52cdb09e3"
+    },
+    {
+      "figure": "FigS3",
+      "panel_or_series": "cube",
+      "sources": [
+        {
+          "path": "data/control_cube_5x5x5.csv",
+          "sha256": "3e74e0f3aeb0517fcb64b8d631813862b269e0ca324962d66f7ffe5909c53cfb"
+        }
+      ],
+      "operation": "Min/max over each sampled (rM,rF) plane at fixed rH.",
+      "rows": 5,
+      "columns": [
+        "rH",
+        "min",
+        "max"
+      ],
+      "plotted_table": "plot_data/FigS3_cube.csv",
+      "plotted_sha256": "a7417a565d5c2828fd4c39b1bd6cc13329f50784d0d5a924b6dd44d297e8c3cc"
+    },
+    {
+      "figure": "FigS4",
+      "panel_or_series": "a",
+      "sources": [
+        {
+          "path": "data/directional_skm_branch.csv",
+          "sha256": "6b33143919088c0f25a305e194d4f3b4c8f97e6dba71895b8d53d87abf4f5eb9"
+        }
+      ],
+      "operation": "All 11 points; use both archived maximum-elasticity columns.",
+      "rows": 11,
+      "columns": [
+        "rho",
+        "alpha",
+        "max_abs_theta_net",
+        "max_abs_theta_directional",
+        "jacobian_mismatch_directional"
+      ],
+      "plotted_table": "plot_data/FigS4_a.csv",
+      "plotted_sha256": "ffad4bc6b3103fbcdf3a455b7d024b75f161701a2898b1bd7306e13de0cd7b18"
+    },
+    {
+      "figure": "FigS4",
+      "panel_or_series": "phys",
+      "sources": [
+        {
+          "path": "data/directional_pair_metrics_phys.csv",
+          "sha256": "ae3f22e938873aad474530da289c55f1adf0449796a4474774ef0a679a8fc4c9"
+        }
+      ],
+      "operation": "All 19 reversible reactions; no rounded/transcribed coordinates.",
+      "rows": 19,
+      "columns": [
+        "reaction",
+        "classification",
+        "v_plus",
+        "v_minus",
+        "v_net",
+        "cancellation_factor",
+        "max_abs_theta_net",
+        "max_abs_theta_directional"
+      ],
+      "plotted_table": "plot_data/FigS4_phys.csv",
+      "plotted_sha256": "443cb51f436ccf3d8834255821bb26157ff6c76771a795bd2b85e6b9ec3ffc43"
+    },
+    {
+      "figure": "FigS4",
+      "panel_or_series": "prol",
+      "sources": [
+        {
+          "path": "data/directional_pair_metrics_prol.csv",
+          "sha256": "999807427239267caf119b8d76e3d1b968df06c293ae41e9cc23e3f2dba8236c"
+        }
+      ],
+      "operation": "All 19 reversible reactions; no rounded/transcribed coordinates.",
+      "rows": 19,
+      "columns": [
+        "reaction",
+        "classification",
+        "v_plus",
+        "v_minus",
+        "v_net",
+        "cancellation_factor",
+        "max_abs_theta_net",
+        "max_abs_theta_directional"
+      ],
+      "plotted_table": "plot_data/FigS4_prol.csv",
+      "plotted_sha256": "a4695c6e6eaed124dee0baaaf4ecd64162ebe85301288a70551625e76556da35"
+    },
+    {
+      "figure": "FigS5",
+      "panel_or_series": "up",
+      "sources": [
+        {
+          "path": "data/dynamic_hysteresis_up_T40000.csv",
+          "sha256": "d58808c77e2c3d790ac23f28bcc048c6eccded6bb9c21bb3c821b833b78aa675"
+        }
+      ],
+      "operation": "All 5001 integration samples, in stored time order; only markers are subsampled.",
+      "rows": 5001,
+      "columns": [
+        "t_h",
+        "a",
+        "Y",
+        "rho",
+        "SAM_uM",
+        "Put_uM",
+        "dYdt_per_h"
+      ],
+      "plotted_table": "plot_data/FigS5_up.csv",
+      "plotted_sha256": "2c90f5330858d9b0d0f7e8389bfabaf32fd1dda28cb9db93089666617ecad4e9"
+    },
+    {
+      "figure": "FigS5",
+      "panel_or_series": "down",
+      "sources": [
+        {
+          "path": "data/dynamic_hysteresis_down_T40000.csv",
+          "sha256": "a4abe43eb6c4427d88a947b6c00d2e46905b5ccb99a69f7c550f2a9dec511e11"
+        }
+      ],
+      "operation": "All 5001 integration samples, in stored time order; only markers are subsampled.",
+      "rows": 5001,
+      "columns": [
+        "t_h",
+        "a",
+        "Y",
+        "rho",
+        "SAM_uM",
+        "Put_uM",
+        "dYdt_per_h"
+      ],
+      "plotted_table": "plot_data/FigS5_down.csv",
+      "plotted_sha256": "93c1fcdd5c11163ea7f7cf3c03b1227091e28a91014103739bd5cb718aaf3bf2"
+    },
+    {
+      "figure": "FigS5",
+      "panel_or_series": "b",
+      "sources": [
+        {
+          "path": "data/dynamic_switching_convergence.csv",
+          "sha256": "08ba4d624a8d62466341aee9e4a7da4be8675984105c5743f9a91ad5e142fced"
+        }
+      ],
+      "operation": "x=1e4/T_h; original Y=1 switch values, no new event-location calculation.",
+      "rows": 4,
+      "columns": [
+        "T_h",
+        "rate_per_h",
+        "a_up_Y1",
+        "a_up_peak",
+        "up_delay_from_fold",
+        "a_down_Y1",
+        "a_down_peak",
+        "down_delay_from_fold",
+        "dynamic_loop_width_Y1",
+        "up_solver_steps",
+        "down_solver_steps",
+        "inverse_T_1e4_per_h"
+      ],
+      "plotted_table": "plot_data/FigS5_b.csv",
+      "plotted_sha256": "f63be77a76eb3655e39a703695a97f9e017477a22b559965a40d2c1eae818000"
+    },
+    {
+      "figure": "FigS5",
+      "panel_or_series": "folds",
+      "sources": [
+        {
+          "path": "data/palc47_folds.csv",
+          "sha256": "2bae642803f0fa7c12a04a5596027ecbede737b5d146e2485bad966d60883721"
+        }
+      ],
+      "operation": "Vertical/horizontal reference lines from archived static folds.",
+      "rows": 2,
+      "columns": [
+        "fold",
+        "s",
+        "a",
+        "Y",
+        "rho",
+        "SAM",
+        "Put",
+        "Spd",
+        "Spm",
+        "dom_real",
+        "near0_real",
+        "direction",
+        "interpretation"
+      ],
+      "plotted_table": "plot_data/FigS5_folds.csv",
+      "plotted_sha256": "34a18cee4d2f38488ce7a72bb9dfb534c3249aa8545f89c84e833bd6b97d3ce8"
+    },
+    {
+      "figure": "FigS6",
+      "panel_or_series": "a",
+      "sources": [
+        {
+          "path": "derived/native_meal_intervals.csv",
+          "sha256": "f533b89e5ed904a2c8c30f4ae360c09bb53a53df211056093d93ad66e01dbc9c"
+        },
+        {
+          "path": "data/native_meal_cycle_summary_v10_2.json",
+          "sha256": "e9d66edc99775799c4476414dd7da2f078f2300a192eb4a638e13e05b65e210a"
+        }
+      ],
+      "operation": "Exact schedule intervals, not step-post of sampled instantaneous input values.",
+      "rows": 7,
+      "columns": [
+        "start_h",
+        "end_h",
+        "aa_input"
+      ],
+      "plotted_table": "plot_data/FigS6_a.csv",
+      "plotted_sha256": "f533b89e5ed904a2c8c30f4ae360c09bb53a53df211056093d93ad66e01dbc9c"
+    },
+    {
+      "figure": "FigS6",
+      "panel_or_series": "b",
+      "sources": [
+        {
+          "path": "derived/native_meal_plot_samples.csv",
+          "sha256": "52a38b4d723f7d4c82379ec273bc24477864ef877d2c85a477d79a04e813790d"
+        },
+        {
+          "path": "data/native_meal_cycle_day26_keypoints.csv",
+          "sha256": "f6455094477802f1de8d69fa64bc75cc38cd512cffb6ea16651dc03497fd01b5"
+        },
+        {
+          "path": "data/native_meal_cycle_summary_v10_2.json",
+          "sha256": "e9d66edc99775799c4476414dd7da2f078f2300a192eb4a638e13e05b65e210a"
+        }
+      ],
+      "operation": "49 archived half-hour SAM samples plus the separately archived peak. Straight display segments; no fabricated dense trajectory.",
+      "rows": 50,
+      "columns": [
+        "daytime_h",
+        "SAM_uM",
+        "source"
+      ],
+      "plotted_table": "plot_data/FigS6_b.csv",
+      "plotted_sha256": "52a38b4d723f7d4c82379ec273bc24477864ef877d2c85a477d79a04e813790d"
+    }
+  ],
+  "contiguous_segments": [
+    {
+      "figure": "Fig8",
+      "panel": "a",
+      "stable": true,
+      "first_row": 0,
+      "last_row": 263,
+      "n_rows": 264,
+      "joins_noncontiguous_rows": false
+    },
+    {
+      "figure": "Fig8",
+      "panel": "a",
+      "stable": false,
+      "first_row": 264,
+      "last_row": 417,
+      "n_rows": 154,
+      "joins_noncontiguous_rows": false
+    },
+    {
+      "figure": "Fig8",
+      "panel": "a",
+      "stable": true,
+      "first_row": 418,
+      "last_row": 628,
+      "n_rows": 211,
+      "joins_noncontiguous_rows": false
+    },
+    {
+      "figure": "Fig8",
+      "panel": "b",
+      "stable": true,
+      "first_row": 0,
+      "last_row": 263,
+      "n_rows": 264,
+      "joins_noncontiguous_rows": false
+    },
+    {
+      "figure": "Fig8",
+      "panel": "b",
+      "stable": false,
+      "first_row": 264,
+      "last_row": 417,
+      "n_rows": 154,
+      "joins_noncontiguous_rows": false
+    },
+    {
+      "figure": "Fig8",
+      "panel": "b",
+      "stable": true,
+      "first_row": 418,
+      "last_row": 628,
+      "n_rows": 211,
+      "joins_noncontiguous_rows": false
+    },
+    {
+      "figure": "Fig9",
+      "panel": "a",
+      "stable": true,
+      "first_row": 0,
+      "last_row": 9,
+      "n_rows": 10,
+      "joins_noncontiguous_rows": false
+    },
+    {
+      "figure": "Fig9",
+      "panel": "a",
+      "stable": false,
+      "first_row": 10,
+      "last_row": 24,
+      "n_rows": 15,
+      "joins_noncontiguous_rows": false
+    },
+    {
+      "figure": "Fig9",
+      "panel": "a",
+      "stable": true,
+      "first_row": 25,
+      "last_row": 40,
+      "n_rows": 16,
+      "joins_noncontiguous_rows": false
+    },
+    {
+      "figure": "FigS2",
+      "panel": "a",
+      "stable": true,
+      "first_row": 0,
+      "last_row": 9,
+      "n_rows": 10,
+      "joins_noncontiguous_rows": false
+    },
+    {
+      "figure": "FigS2",
+      "panel": "a",
+      "stable": false,
+      "first_row": 10,
+      "last_row": 24,
+      "n_rows": 15,
+      "joins_noncontiguous_rows": false
+    },
+    {
+      "figure": "FigS2",
+      "panel": "a",
+      "stable": true,
+      "first_row": 25,
+      "last_row": 40,
+      "n_rows": 16,
+      "joins_noncontiguous_rows": false
+    }
+  ],
+  "derived_inputs": {
+    "producer": "prepare_figure_inputs.py",
+    "producer_sha256": "2fe27540f9335cafc3973beb6d1c1cb894e7a3d632a258cffca58ff24c162630",
+    "source_sha256": {
+      "source_code/audit_BIOMD0000000190.py": "48475d08eabe0323f0fe474762363cde1017ad67e9325fc5e2b8ed3192ed7b15",
+      "source_code/BIOMD0000000190_url.xml": "e0087d22a559278e556941d4b95014f7c9ef45d642f848c3d1fbf8785fd3b83d",
+      "data/native_meal_cycle_day26_keypoints.csv": "f6455094477802f1de8d69fa64bc75cc38cd512cffb6ea16651dc03497fd01b5",
+      "data/native_meal_cycle_summary_v10_2.json": "e9d66edc99775799c4476414dd7da2f078f2300a192eb4a638e13e05b65e210a"
+    },
+    "files": {
+      "derived/skm_participation_2006.csv": {
+        "sha256": "db412a553900b7cff5cc981f9199aa0894a000ebf4c87b6cb1f3e9bfa59b1650",
+        "method": "deterministic recomputation from original SBML; full 11-state participation diagnostic; no Monte Carlo"
+      },
+      "derived/participation_diagnostic.json": {
+        "sha256": "1f5824b2d4c4cf2d796607d9143e2ccea16aa37b15ce4b07dff2503c0a611c0d",
+        "method": "diagnostics of the recomputation above"
+      },
+      "derived/native_meal_intervals.csv": {
+        "sha256": "f533b89e5ed904a2c8c30f4ae360c09bb53a53df211056093d93ad66e01dbc9c",
+        "method": "piecewise-constant intervals copied algorithmically from archived schedule JSON; pointwise discontinuity values do not lengthen meals"
+      },
+      "derived/native_meal_plot_samples.csv": {
+        "sha256": "52a38b4d723f7d4c82379ec273bc24477864ef877d2c85a477d79a04e813790d",
+        "method": "49 archived half-hour SAM samples plus the separately archived maximum; sorted by time; no new integration or interpolation"
+      }
+    }
+  }
+}

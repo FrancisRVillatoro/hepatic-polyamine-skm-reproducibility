@@ -1,0 +1,13 @@
+{
+  "rho0": 0.05,
+  "q": 3,
+  "n": 3,
+  "m": 0.0,
+  "Y0_A": 0.37475617678431544,
+  "a_down": 3.3233658431238973,
+  "a_up": 3.4089393370337833,
+  "bistable_width": 0.08557349390988571,
+  "analytic_fold_polynomial": "Y^4 - 2 Y + 3 Y0 = 0",
+  "interpretation": "explicit Y self-reinforcement alone is sufficient for bistability at m=0; SAM-to-Y metabolic feedback is not necessary but lowers both fold amplitudes and broadens the bistable interval",
+  "full_system_reason": "at m=0 the constrained Jacobian is block triangular because c=0; the metabolic block is stable at both folds and hprime(0)=1 exactly"
+}

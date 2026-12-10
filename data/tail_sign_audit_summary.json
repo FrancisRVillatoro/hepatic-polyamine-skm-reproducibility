@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "mu": 2.151802422190499,
+  "SAM_archived_uM": 1055431560.6889416,
+  "SAM_multiprecision_equilibrium_uM": 1055431573.7562542,
+  "constrained_residual_inf": 5.04613690207346e-71,
+  "rightmost_physical_eigenvalue_per_h": -9.675699208216815e-15,
+  "eigenpair_residual_inf": 7.435537138253323e-78,
+  "next_eigenvalue_modulus_per_h": 0.013155647920919144,
+  "spectral_separation_ratio": 1359658629088.7463,
+  "double_coordinate_choices": 48,
+  "double_coordinate_negative": 48,
+  "double_coordinate_min_per_h": -1.7522128079887874e-14,
+  "double_coordinate_max_per_h": -2.459779233789395e-15,
+  "double_h_sweep_min_per_h": -1.3817373136333915e-14,
+  "double_h_sweep_max_per_h": -4.701297468866979e-15,
+  "conclusion": "The sign is resolved as negative for the encoded model at the final checkpoint. No uniform negative spectral gap at mu_infinity is claimed."
+}
